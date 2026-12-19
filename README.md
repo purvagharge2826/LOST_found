@@ -74,8 +74,8 @@ Open the live website and click **Quick Judge / Demo Access** to explore the app
 
 ## 👥 Team Members
 
-- Add your name
-- Add your teammate's name
+- Purva Gharge
+- Kaustubh Nikam
 
 ## 🏫 Institute
 
